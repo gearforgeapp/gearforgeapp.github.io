@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://sebwith.github.io/sitemap.xml
+Sitemap: https://gearforgeapp.github.io/sitemap.xml

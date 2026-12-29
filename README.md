@@ -1,5 +1,5 @@
-# sebwith.github.io
-Website for GearForge – 3D Gear Generator: https://sebwith.github.io/
+# gearforgeapp.github.io
+Website for GearForge – 3D Gear Generator: https://gearforgeapp.github.io/
 
 - Texts live in `_build/build.py`. After a change, run `py _build/build.py` and commit the result.
 - `style.css` and `app.js` are edited directly. No external scripts, fonts, cookies or analytics.

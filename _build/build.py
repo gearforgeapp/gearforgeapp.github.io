@@ -1,9 +1,9 @@
 """Builds index.html (English) and sv/index.html (Swedish). Run from the repo root: py _build/build.py
 Texts must describe the version that is public on Google Play (now 2.2.1), not test versions."""
 import html, json
-URL = 'https://sebwith.github.io'
+URL = 'https://gearforgeapp.github.io'
 PLAY = 'https://play.google.com/store/apps/details?id=com.gearforge.geargenerator'
-POLICY = '/gearforge/privacy-policy/'
+POLICY = 'https://sebwith.github.io/gearforge/privacy-policy/'  # published from the gearforge repo; the app links to it
 MAIL = 'gearforge.app@gmail.com'
 
 COMMON = ['spur', 'helical', 'bevel', 'rack', 'planetary', 'worm_pair']
@@ -286,4 +286,4 @@ put('404.html', head(nf, '<meta name="robots" content="noindex">\n') + '''<body 
 ''')
 put('robots.txt', f'User-agent: *\nAllow: /\nSitemap: {URL}/sitemap.xml\n')
 put('sitemap.xml', '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
-    ''.join(f'<url><loc>{URL}{p}</loc></url>\n' for p in ('/', '/sv/', POLICY)) + '</urlset>\n')
+    ''.join(f'<url><loc>{URL}{p}</loc></url>\n' for p in ('/', '/sv/')) + '</urlset>\n')
