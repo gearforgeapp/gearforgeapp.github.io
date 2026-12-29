@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GearForge – 3D-kugghjul i Androidmobilen</title>
+<meta name="description" content="Konstruera kugghjul för 3D-utskrift i din Androidmobil. Ersätt ett trasigt kugghjul med hjälp av skjutmått, välj bland 14 typer och exportera STL, 3MF, STEP, IGES, SVG eller DXF.">
+<meta name="theme-color" content="#002b3f">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/barlow-semicondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="canonical" href="https://sebwith.github.io/sv/">
+<link rel="alternate" hreflang="en" href="https://sebwith.github.io/">
+<link rel="alternate" hreflang="sv" href="https://sebwith.github.io/sv/">
+<link rel="alternate" hreflang="x-default" href="https://sebwith.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GearForge – 3D-kugghjul i Androidmobilen">
+<meta property="og:description" content="Konstruera kugghjul för 3D-utskrift i din Androidmobil. Ersätt ett trasigt kugghjul med hjälp av skjutmått, välj bland 14 typer och exportera STL, 3MF, STEP, IGES, SVG eller DXF.">
+<meta property="og:url" content="https://sebwith.github.io/sv/">
+<meta property="og:image" content="https://sebwith.github.io/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GearForge – 3D Gear Generator", "operatingSystem": "Android 7.0+", "applicationCategory": "DesignApplication", "description": "Konstruera kugghjul för 3D-utskrift i din Androidmobil. Ersätt ett trasigt kugghjul med hjälp av skjutmått, välj bland 14 typer och exportera STL, 3MF, STEP, IGES, SVG eller DXF.", "url": "https://sebwith.github.io/sv/", "installUrl": "https://play.google.com/store/apps/details?id=com.gearforge.geargenerator", "image": "https://sebwith.github.io/img/og.jpg", "inLanguage": "sv", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
+</head>
+<body>
+<a class="skip" href="#main">Hoppa till innehållet</a>
+<header class="dark"><div class="in">
+<a class="brand" href="/sv/"><img src="/img/logo.webp" width="34" height="34" alt="">GearForge</a>
+<nav><a href="#fix">Trasigt hjul</a><a href="#app">Appen</a><a href="#types">Kugghjulstyper</a><a href="#formats">Filformat</a><a href="#price">Pris</a><a href="#faq">Frågor</a></nav>
+<a class="lang" href="/" hreflang="en" lang="en">English</a>
+</div></header>
+<main id="main">
+<section class="dark band hero"><div class="in two">
+<div><h1>Konstruera kugghjul i mobilen, klara att skriva ut</h1><p class="lead">GearForge gör några få mått till en 3D-modell av ett kugghjul. Mät en gammal del eller börja med en förinställning, granska den i 3D och exportera filen till skrivaren eller CAD-programmet.</p>
+<div class="act"><a class="btn" href="https://play.google.com/store/apps/details?id=com.gearforge.geargenerator&amp;hl=sv">Hämta på Google Play</a><span class="note" style="margin:0">Gratis med 3 exporter. Inget konto. Android 7 eller senare.</span></div></div>
+<div><div class="rig">
+<svg id="rig" viewBox="0 0 160 100" role="img" aria-label="Två kugghjul som snurrar ihop, med delningscirklar och avståndet mellan axlarna"><image href="/img/types/planetary.webp" width="160" height="100"/></svg>
+<div class="ctl"><div><label for="z1">Kuggar, ljust hjul <output id="o1" for="z1">18</output></label><input id="z1" type="range" min="14" max="50" value="18"></div>
+<div><label for="z2">Kuggar, mörkt hjul <output id="o2" for="z2">30</output></label><input id="z2" type="range" min="14" max="50" value="30"></div></div>
+<dl class="res"><div><dt>Utväxling</dt><dd id="ratio">–</dd></div><div><dt>Axelavstånd</dt><dd id="dist">–</dd></div><div><dt>Ytterdiametrar</dt><dd id="od">–</dd></div></dl>
+</div><p class="note">Prova: dra i reglagen. Det här är en platt ritning i modul 1. Appen bygger hela 3D-delen.</p></div>
+</div></section>
+
+<section class="pale band fix" id="fix"><div class="in two">
+<div><h2>Ersätt ett trasigt kugghjul med skjutmått och antal kuggar</h2><p class="lead">Modulen bestämmer hur stort ett kugghjul är. Mät över topparna på det gamla hjulet och räkna kuggarna, så får du fram den här. Appen gör samma sak, lägger till axelhålet och öppnar en färdig 3D-modell.</p><p style="margin-top:16px;max-width:58ch">I appen kan du också utgå från delningsdiameter eller kuggdelning, kontrollera kuggdjupet och välja rund, D-formad, sexkantig eller fyrkantig axel eller axel med kilspår, med passningen Glid, Tajt eller Exakt.</p></div>
+<div class="calc"><div class="f">
+<label>Ytterdiameter, mm<input id="d" type="text" inputmode="decimal" value="32,8" autocomplete="off"></label>
+<label>Antal kuggar<input id="z" type="text" inputmode="numeric" value="20" autocomplete="off"></label></div>
+<div class="out" id="out" aria-live="polite"></div><p class="note">Gäller vanliga raka kugghjul med normal kugghöjd: modul = ytterdiameter ÷ (kuggar + 2).</p></div>
+</div></section>
+
+<section class="dark band" id="app"><div class="in">
+<h2>Från idé till fil, steg för steg</h2><p class="lead">Riktiga skärmbilder från appen. 3D-vyerna är förhandsvisningar av modellen.</p>
+<div class="shots" tabindex="0" role="group" aria-label="Från idé till fil, steg för steg">
+<figure><img src="/img/app/sv-landing.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Börja med ett jobb</b>Laga ett hjul, skriv ut en planetväxel eller konstruera eget.</figcaption></figure>
+<figure><img src="/img/app/sv-explore.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Välj typ och förinställning</b>44 förinställningar, och varje kort säger vad du får.</figcaption></figure>
+<figure><img src="/img/app/sv-compound-editor.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Granska i 3D</b>Vrid, zooma, ändra ett värde, ångra. Måtten följer med direkt.</figcaption></figure>
+<figure><img src="/img/app/sv-print-check.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Kontrollera före utskrift</b>Varnar för överhäng, för liten byggplatta och modellens begränsningar.</figcaption></figure>
+<figure><img src="/img/app/sv-kit.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Ladda ner hela satsen</b>Separata STL-filer och utskriftsinställningar i en ZIP.</figcaption></figure>
+</div></div></section>
+
+<section class="band" id="types"><div class="in">
+<h2>14 kugghjulstyper</h2><p class="lead">Varje bild är ritad från en modell som appens egen geometrikod har byggt.</p>
+<h3 class="sub">Vanliga typer</h3>
+<ul class="types">
+<li><img src="/img/types/spur.webp" width="440" height="340" alt="" loading="lazy"><h4>Rakt kugghjul</h4><p>Raka kuggar för parallella axlar.</p></li>
+<li><img src="/img/types/helical.webp" width="440" height="340" alt="" loading="lazy"><h4>Snedskuret kugghjul</h4><p>Vinklade kuggar som går tystare och mjukare.</p></li>
+<li><img src="/img/types/bevel.webp" width="440" height="340" alt="" loading="lazy"><h4>Koniskt kugghjul</h4><p>Ett koniskt hjul för axlar som möts i vinkel. Skriv ut två lika 45°-hjul för 1:1.</p></li>
+<li><img src="/img/types/rack.webp" width="440" height="340" alt="" loading="lazy"><h4>Kuggstång och drev</h4><p>Gör rotation till rak rörelse. Båda delarna ingår.</p></li>
+<li><img src="/img/types/planetary.webp" width="440" height="340" alt="" loading="lazy"><h4>Planetväxel</h4><p>Sol, ring och 2–6 planeter. Hög utväxling på liten yta.</p></li>
+<li><img src="/img/types/worm_pair.webp" width="440" height="340" alt="" loading="lazy"><h4>Snäckväxel</h4><p>Snäcka och hjul för korsande axlar, utan axelhål.</p><span class="tag">Förenklad modell</span></li>
+</ul>
+<h3 class="sub">Specialtyper</h3>
+<ul class="types">
+<li><img src="/img/types/internal_ring.webp" width="440" height="340" alt="" loading="lazy"><h4>Invändigt ringhjul</h4><p>Kuggar på insidan, till exempel för en planetväxel.</p></li>
+<li><img src="/img/types/compound.webp" width="440" height="340" alt="" loading="lazy"><h4>Dubbelkugghjul</h4><p>Två kugghjul i ett stycke med gemensamt axelhål.</p></li>
+<li><img src="/img/types/belt.webp" width="440" height="340" alt="" loading="lazy"><h4>Remhjul för kuggrem</h4><p>Två remhjul. Remmen visas men ingår inte. Beta: inte provat med riktig rem.</p></li>
+<li><img src="/img/types/cycloidal.webp" width="440" height="340" alt="" loading="lazy"><h4>Cykloidhjul</h4><p>Rundade kuggar som i klockor. Ett ensamt hjul, inte en cykloidväxel.</p></li>
+<li><img src="/img/types/screw_gear.webp" width="440" height="340" alt="" loading="lazy"><h4>Skruvhjul</h4><p>Kraftigt vinklade kuggar för korsande axlar. Ett av hjulen i paret.</p></li>
+<li><img src="/img/types/hypoid.webp" width="440" height="340" alt="" loading="lazy"><h4>Hypoidhjul</h4><p>Liknar ett koniskt hjul och saknar den riktiga hypoidens förskjutning.</p><span class="tag">Förenklad modell</span></li>
+<li><img src="/img/types/face_gear.webp" width="440" height="340" alt="" loading="lazy"><h4>Plankugghjul</h4><p>En platt skiva med raka kuggar, inte äkta plankuggar.</p><span class="tag">Förenklad modell</span></li>
+<li><img src="/img/types/harmonic_drive.webp" width="440" height="340" alt="" loading="lazy"><h4>Spännings&shy;vågs&shy;växel</h4><p>Bara det fintandade hjulet, utan ring och våggenerator.</p><span class="tag">Förenklad modell</span></li>
+</ul>
+<p class="note" style="margin-top:32px">Förenklade modeller visar den allmänna formen men har inte den riktiga mekanismens exakta kuggform. Appen säger det innan du exporterar.</p>
+</div></section>
+
+<section class="pale band" id="kits"><div class="in">
+<h2>Två startsatser, klara att ladda ner</h2><div class="kits"><div><h3>Planetväxelsats 3:1 eller 5:1</h3><p>Sol, tre planeter och ring som separata STL-filer, plus två valfria provhjul för att testa passningen. För en 5 mm D-axel, som på många NEMA 17-motorer. Ringen är 93–98 mm bred och får plats på en byggplatta på 180 mm.</p><p><strong>Endast kugghjul. Motor, planetbärare, hus och pinnar ingår inte.</strong></p></div><div><h3>GT2-remhjulspar 2:1 (beta)</h3><p>Remhjul med 20 och 40 kuggar för en 6 mm GT2-rem och en 5 mm axel.</p><p><strong>Endast remhjul. Spåret är förenklat och har inte provats med rem.</strong></p></div></div><p class="note" style="margin-top:28px">Satserna är kontrollerade som datormodeller men har inte provats i utskrift än. Skriv ut provhjulen först när du gör planetväxeln.</p>
+</div></section>
+
+<section class="band" id="formats"><div class="in">
+<h2>Sex filformat</h2>
+<table class="fmt"><thead><tr><th scope="col">Format</th><th scope="col">Används till</th><th scope="col">Bra att veta</th></tr></thead><tbody><tr><th scope="row">STL</th><td>3D-utskrift</td><td>Fungerar med de flesta skrivare och slicers.</td></tr><tr><th scope="row">3MF</th><td>3D-utskrift</td><td>Har med sin enhet, så storleken är alltid i millimeter.</td></tr><tr><th scope="row">STEP</th><td>CAD</td><td>En solid av plana ytor, inte släta CAD-ytor.</td></tr><tr><th scope="row">IGES</th><td>Referens i CAD</td><td>Endast kanter, ingen solid.</td></tr><tr><th scope="row">SVG</th><td>Laserskärning, illustration</td><td>Konturen av en del i 2D.</td></tr><tr><th scope="row">DXF</th><td>Laserskärning, CNC</td><td>Konturen av en del i 2D.</td></tr></tbody></table>
+</div></section>
+
+<section class="pale band" id="price"><div class="in">
+<h2>Börja gratis, betala en gång för Pro</h2>
+<table class="plan"><thead><tr><td></td><th scope="col">Gratis</th><th scope="col">Pro</th></tr></thead><tbody><tr><th scope="row">Typer och förinställ&shy;ningar</th><td>Alla</td><td>Alla</td></tr><tr><th scope="row">Exporter</th><td>3, sedan en kort annons per export</td><td>Obegränsat</td></tr><tr><th scope="row">Annonser</th><td>Bara om du själv väljer att se en</td><td>Inga</td></tr><tr><th scope="row">3D-nät</th><td>Standard</td><td>Finare</td></tr><tr><th scope="row">Betalning</th><td>Ingen</td><td>En gång, ingen prenume&shy;ration</td></tr></tbody></table>
+<p class="note">Priset visas i appen och i Google Play. Att dela en fil du redan har exporterat kostar ingen ny export.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="in two faqg">
+<div><h2>Frågor och svar</h2><p class="lead">Hittar du inte svaret? Skriv till <a href="mailto:gearforge.app@gmail.com">gearforge.app@gmail.com</a></p></div>
+<div><details><summary>Måste jag kunna CAD?</summary><p>Nej. Du anger mått som antal kuggar och axelstorlek, så bygger appen modellen. Fälten har korta förklaringar.</p></details><details><summary>Kommer kugghjulet att passa?</summary><p>Är det ett vanligt rakt kugghjul och du mäter noga är chansen god. Skrivare skiljer sig åt, så skriv ut ett hjul och prova innan du gör fler.</p></details><details><summary>Hur starka är utskrivna kugghjul?</summary><p>Det beror på material, storlek och utskriftsinställningar. Appen ger råd men ingen garanti. Använd inte utskrivna kugghjul där någon kan skadas om de går sönder.</p></details><details><summary>Kan jag använda tum?</summary><p>Ja. Du kan växla mellan millimeter och tum.</p></details><details><summary>Laddas mina konstruktioner upp?</summary><p>Nej. Konstruktioner, mått och filer stannar i mobilen. Det finns inget konto och kameran används inte. Väljer du att se en annons sköts den av Google AdMob, med samtyckesfråga där det krävs.</p></details><details><summary>Fungerar appen utan internet?</summary><p>Ja, för att konstruera och för exporter som inte kräver annons. Annonser och köp behöver uppkoppling.</p></details><details><summary>Jag har bytt mobil. Försvinner Pro?</summary><p>Nej. Pro hör till ditt Google-konto. Välj att återställa köp i den nya mobilen. Sparade konstruktioner finns kvar i den gamla.</p></details></div>
+</div></section>
+
+<section class="dark band"><div class="in"><h2>Gör ditt första kugghjul i dag</h2>
+<div class="act"><a class="btn" href="https://play.google.com/store/apps/details?id=com.gearforge.geargenerator&amp;hl=sv">Hämta på Google Play</a><span class="note" style="margin:0">Gratis med 3 exporter. Inget konto. Android 7 eller senare.</span></div></div></section>
+</main>
+<footer class="dark"><div class="in"><span>© 2026 GearForge</span>
+<a href="/gearforge/privacy-policy/">Integritetspolicy</a><a href="mailto:gearforge.app@gmail.com">Support: gearforge.app@gmail.com</a></div></footer>
+<script src="/app.js"></script>
+</body>
+</html>

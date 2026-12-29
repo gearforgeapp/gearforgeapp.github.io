@@ -1,124 +1,116 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="GearForge — 3D gear generator for Android. Parametric, 3D-printable gears with export to STL, 3MF, STEP, IGES, SVG and DXF." />
-  <title>GearForge — 3D Gear Generator</title>
-  <style>
-    :root {
-      --bg: #f5f8fb;
-      --surface: #ffffff;
-      --ink: #1a2b36;
-      --muted: #52616d;
-      --accent: #00658c;
-      --border: #e2eaf1;
-      --radius: 14px;
-      --shadow: 0 2px 10px rgba(0, 45, 72, 0.07);
-      --maxw: 720px;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--ink);
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      font-size: 16px;
-      line-height: 1.65;
-      -webkit-font-smoothing: antialiased;
-    }
-
-    a { color: var(--accent); }
-
-    .wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
-
-    header {
-      background: linear-gradient(135deg, #003a53 0%, #00658c 60%, #0087b8 100%);
-      color: #eaf6ff;
-      padding: 48px 0 40px;
-    }
-
-    header h1 { margin: 0; font-size: 30px; letter-spacing: -0.01em; }
-
-    header p { margin: 6px 0 0; color: #b9e0f5; font-size: 16px; }
-
-    main { padding: 34px 0 10px; }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      box-shadow: var(--shadow);
-      padding: 26px 24px;
-      margin-bottom: 20px;
-    }
-
-    h2 { font-size: 17px; margin: 0 0 10px; }
-
-    ul.links { list-style: none; margin: 0; padding: 0; }
-
-    ul.links li {
-      border-top: 1px solid var(--border);
-      padding: 12px 0;
-    }
-
-    ul.links li:first-child { border-top: 0; padding-top: 0; }
-
-    ul.links li:last-child { padding-bottom: 0; }
-
-    .label { display: block; color: var(--muted); font-size: 13px; }
-
-    footer {
-      color: var(--muted);
-      font-size: 13px;
-      padding: 8px 0 44px;
-    }
-
-    .sv { color: var(--muted); }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GearForge – 3D gear generator for Android</title>
+<meta name="description" content="Design 3D-printable gears on your Android phone. Replace a broken gear from caliper measurements, choose from 14 gear types and export STL, 3MF, STEP, IGES, SVG or DXF.">
+<meta name="theme-color" content="#002b3f">
+<link rel="icon" type="image/png" href="/favicon.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/fonts/barlow-semicondensed-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/style.css">
+<link rel="canonical" href="https://sebwith.github.io/">
+<link rel="alternate" hreflang="en" href="https://sebwith.github.io/">
+<link rel="alternate" hreflang="sv" href="https://sebwith.github.io/sv/">
+<link rel="alternate" hreflang="x-default" href="https://sebwith.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="GearForge – 3D gear generator for Android">
+<meta property="og:description" content="Design 3D-printable gears on your Android phone. Replace a broken gear from caliper measurements, choose from 14 gear types and export STL, 3MF, STEP, IGES, SVG or DXF.">
+<meta property="og:url" content="https://sebwith.github.io/">
+<meta property="og:image" content="https://sebwith.github.io/img/og.jpg">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "GearForge – 3D Gear Generator", "operatingSystem": "Android 7.0+", "applicationCategory": "DesignApplication", "description": "Design 3D-printable gears on your Android phone. Replace a broken gear from caliper measurements, choose from 14 gear types and export STL, 3MF, STEP, IGES, SVG or DXF.", "url": "https://sebwith.github.io/", "installUrl": "https://play.google.com/store/apps/details?id=com.gearforge.geargenerator", "image": "https://sebwith.github.io/img/og.jpg", "inLanguage": "en", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script>
 </head>
 <body>
-  <header>
-    <div class="wrap">
-      <h1>GearForge</h1>
-      <p>3D Gear Generator for Android</p>
-    </div>
-  </header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="dark"><div class="in">
+<a class="brand" href="/"><img src="/img/logo.webp" width="34" height="34" alt="">GearForge</a>
+<nav><a href="#fix">Broken gear</a><a href="#app">The app</a><a href="#types">Gear types</a><a href="#formats">File formats</a><a href="#price">Price</a><a href="#faq">Questions</a></nav>
+<a class="lang" href="/sv/" hreflang="sv" lang="sv">Svenska</a>
+</div></header>
+<main id="main">
+<section class="dark band hero"><div class="in two">
+<div><h1>Design gears on your phone, ready to print</h1><p class="lead">GearForge turns a few numbers into a 3D model of a gear. Measure an old part or start from a preset, check it in 3D and export the file to your printer or CAD program.</p>
+<div class="act"><a class="btn" href="https://play.google.com/store/apps/details?id=com.gearforge.geargenerator&amp;hl=en">Get it on Google Play</a><span class="note" style="margin:0">Free with 3 exports. No account. Android 7 or later.</span></div></div>
+<div><div class="rig">
+<svg id="rig" viewBox="0 0 160 100" role="img" aria-label="Two gears turning together, with their pitch circles and the distance between the shafts"><image href="/img/types/planetary.webp" width="160" height="100"/></svg>
+<div class="ctl"><div><label for="z1">Teeth, light gear <output id="o1" for="z1">18</output></label><input id="z1" type="range" min="14" max="50" value="18"></div>
+<div><label for="z2">Teeth, dark gear <output id="o2" for="z2">30</output></label><input id="z2" type="range" min="14" max="50" value="30"></div></div>
+<dl class="res"><div><dt>Ratio</dt><dd id="ratio">–</dd></div><div><dt>Shaft distance</dt><dd id="dist">–</dd></div><div><dt>Outer diameters</dt><dd id="od">–</dd></div></dl>
+</div><p class="note">Try it: drag the sliders. This is a flat drawing at module 1. The app builds the whole 3D part.</p></div>
+</div></section>
 
-  <main class="wrap">
-    <section class="card">
-      <h2>About</h2>
-      <p>GearForge designs parametric, 3D-printable gears on your phone: 14 gear types,
-        live geometry validation and export to STL, 3MF, STEP, IGES, SVG and DXF.
-        Everything runs on your device — no account and no sign-in.</p>
-      <p class="sv" lang="sv">GearForge konstruerar parametriska, 3D-utskrivbara kugghjul
-        i mobilen: 14 kugghjulstyper, validering i realtid och export till STL, 3MF, STEP,
-        IGES, SVG och DXF. Allt körs lokalt på enheten — inget konto och ingen inloggning.</p>
-    </section>
+<section class="pale band fix" id="fix"><div class="in two">
+<div><h2>Replace a broken gear with calipers and a tooth count</h2><p class="lead">A gear’s size is set by its module. Measure across the tips of the old gear, count the teeth, and you can work it out here. The app does the same, then adds the shaft hole and opens a finished 3D model.</p><p style="margin-top:16px;max-width:58ch">In the app you can also start from the pitch diameter or tooth pitch, check the tooth depth, and choose a round, D-shaped, keyed, hex or square shaft with a slide, snug or exact fit.</p></div>
+<div class="calc"><div class="f">
+<label>Outer diameter, mm<input id="d" type="text" inputmode="decimal" value="32.8" autocomplete="off"></label>
+<label>Number of teeth<input id="z" type="text" inputmode="numeric" value="20" autocomplete="off"></label></div>
+<div class="out" id="out" aria-live="polite"></div><p class="note">Applies to ordinary spur gears with standard tooth height: module = outer diameter ÷ (teeth + 2).</p></div>
+</div></section>
 
-    <section class="card">
-      <h2>GearForge</h2>
-      <ul class="links">
-        <li>
-          <span class="label">Android / Google Play</span>
-          <a href="https://play.google.com/store/apps/details?id=com.gearforge.geargenerator">play.google.com — GearForge</a>
-        </li>
-        <li>
-          <span class="label">Privacy policy / Integritetspolicy</span>
-          <a href="/gearforge/privacy-policy">sebwith.github.io/gearforge/privacy-policy</a>
-        </li>
-        <li>
-          <span class="label">Support</span>
-          <a href="mailto:gearforge.app@gmail.com">gearforge.app@gmail.com</a>
-        </li>
-      </ul>
-    </section>
-  </main>
+<section class="dark band" id="app"><div class="in">
+<h2>From idea to file, step by step</h2><p class="lead">Real screens from the app. The 3D views are previews of the model.</p>
+<div class="shots" tabindex="0" role="group" aria-label="From idea to file, step by step">
+<figure><img src="/img/app/en-landing.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Start from a job</b>Fix a gear, print a planetary set or design your own.</figcaption></figure>
+<figure><img src="/img/app/en-explore.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Pick a type and a preset</b>44 presets, and each card says what you get.</figcaption></figure>
+<figure><img src="/img/app/en-compound-editor.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Inspect it in 3D</b>Turn, zoom, change a value, undo. Dimensions update as you type.</figcaption></figure>
+<figure><img src="/img/app/en-print-check.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Check before you print</b>Warns about overhangs, bed size and the limits of the model.</figcaption></figure>
+<figure><img src="/img/app/en-kit.webp" width="540" height="1130" alt="" loading="lazy"><figcaption><b>Download the whole set</b>Separate STL files and print settings in one ZIP.</figcaption></figure>
+</div></div></section>
 
-  <footer class="wrap">
-    <p>© 2026 GearForge · <a href="/app-ads.txt">app-ads.txt</a></p>
-  </footer>
+<section class="band" id="types"><div class="in">
+<h2>14 gear types</h2><p class="lead">Every picture is drawn from a model made by the app’s own geometry code.</p>
+<h3 class="sub">Common types</h3>
+<ul class="types">
+<li><img src="/img/types/spur.webp" width="440" height="340" alt="" loading="lazy"><h4>Spur gear</h4><p>Straight teeth for parallel shafts.</p></li>
+<li><img src="/img/types/helical.webp" width="440" height="340" alt="" loading="lazy"><h4>Helical gear</h4><p>Angled teeth that run more quietly and smoothly.</p></li>
+<li><img src="/img/types/bevel.webp" width="440" height="340" alt="" loading="lazy"><h4>Bevel gear</h4><p>A cone-shaped gear for shafts that meet at an angle. Print two equal 45° gears for 1:1.</p></li>
+<li><img src="/img/types/rack.webp" width="440" height="340" alt="" loading="lazy"><h4>Rack and pinion</h4><p>Turns rotation into straight motion. Both parts included.</p></li>
+<li><img src="/img/types/planetary.webp" width="440" height="340" alt="" loading="lazy"><h4>Planetary gears</h4><p>Sun, ring and 2–6 planets for a high ratio in a small space.</p></li>
+<li><img src="/img/types/worm_pair.webp" width="440" height="340" alt="" loading="lazy"><h4>Worm pair</h4><p>Worm and wheel for crossing shafts, without shaft holes.</p><span class="tag">Simplified model</span></li>
+</ul>
+<h3 class="sub">Specialised types</h3>
+<ul class="types">
+<li><img src="/img/types/internal_ring.webp" width="440" height="340" alt="" loading="lazy"><h4>Internal ring</h4><p>Teeth on the inside, for example for a planetary set.</p></li>
+<li><img src="/img/types/compound.webp" width="440" height="340" alt="" loading="lazy"><h4>Compound gear</h4><p>Two gears in one piece on the same shaft hole.</p></li>
+<li><img src="/img/types/belt.webp" width="440" height="340" alt="" loading="lazy"><h4>Timing belt pulleys</h4><p>Two pulleys. The belt is shown but not included. Beta: not tested with a real belt.</p></li>
+<li><img src="/img/types/cycloidal.webp" width="440" height="340" alt="" loading="lazy"><h4>Cycloid gear</h4><p>Rounded clock-style teeth. A single gear, not a cycloidal drive.</p></li>
+<li><img src="/img/types/screw_gear.webp" width="440" height="340" alt="" loading="lazy"><h4>Screw gear</h4><p>Steeply angled teeth for crossing shafts. One gear of the pair.</p></li>
+<li><img src="/img/types/hypoid.webp" width="440" height="340" alt="" loading="lazy"><h4>Hypoid gear</h4><p>Bevel-style gear without the offset of a real hypoid.</p><span class="tag">Simplified model</span></li>
+<li><img src="/img/types/face_gear.webp" width="440" height="340" alt="" loading="lazy"><h4>Face gear</h4><p>A flat disc with spur teeth, not true face teeth.</p><span class="tag">Simplified model</span></li>
+<li><img src="/img/types/harmonic_drive.webp" width="440" height="340" alt="" loading="lazy"><h4>Harmonic drive</h4><p>The fine-toothed gear only, without ring and wave generator.</p><span class="tag">Simplified model</span></li>
+</ul>
+<p class="note" style="margin-top:32px">Simplified models show the general shape but do not have the exact tooth form of the real mechanism. The app says so before you export.</p>
+</div></section>
+
+<section class="pale band" id="kits"><div class="in">
+<h2>Two starter sets, ready to download</h2><div class="kits"><div><h3>Planetary set 3:1 or 5:1</h3><p>Sun, three planets and a ring as separate STL files, plus two optional test gears for checking the fit. For a 5 mm D-shaft, such as many NEMA 17 motors. The ring is 93–98 mm wide and fits a 180 mm print bed.</p><p><strong>Gears only. Motor, carrier, housing and pins are not included.</strong></p></div><div><h3>GT2 pulley pair 2:1 (beta)</h3><p>Pulleys with 20 and 40 teeth for a 6 mm GT2 belt and a 5 mm shaft.</p><p><strong>Pulleys only. The groove is simplified and has not been tested with a belt.</strong></p></div></div><p class="note" style="margin-top:28px">The sets are checked in the computer model but have not been print-tested yet. For the planetary set, print the test gears first.</p>
+</div></section>
+
+<section class="band" id="formats"><div class="in">
+<h2>Six file formats</h2>
+<table class="fmt"><thead><tr><th scope="col">Format</th><th scope="col">Use it for</th><th scope="col">Good to know</th></tr></thead><tbody><tr><th scope="row">STL</th><td>3D printing</td><td>Works with most printers and slicers.</td></tr><tr><th scope="row">3MF</th><td>3D printing</td><td>Carries its unit, so the size is always millimetres.</td></tr><tr><th scope="row">STEP</th><td>CAD</td><td>A solid made of flat faces, not smooth CAD surfaces.</td></tr><tr><th scope="row">IGES</th><td>CAD reference</td><td>Edges only, not a solid.</td></tr><tr><th scope="row">SVG</th><td>Laser cutting, illustration</td><td>The outline of one part in 2D.</td></tr><tr><th scope="row">DXF</th><td>Laser cutting, CNC</td><td>The outline of one part in 2D.</td></tr></tbody></table>
+</div></section>
+
+<section class="pale band" id="price"><div class="in">
+<h2>Free to start, one payment for Pro</h2>
+<table class="plan"><thead><tr><td></td><th scope="col">Free</th><th scope="col">Pro</th></tr></thead><tbody><tr><th scope="row">Gear types and presets</th><td>All</td><td>All</td></tr><tr><th scope="row">Exports</th><td>3, then one short ad per export</td><td>Unlimited</td></tr><tr><th scope="row">Ads</th><td>Only if you choose to watch one</td><td>None</td></tr><tr><th scope="row">3D mesh</th><td>Standard</td><td>Finer</td></tr><tr><th scope="row">Payment</th><td>None</td><td>Once, no subscription</td></tr></tbody></table>
+<p class="note">The price is shown in the app and in Google Play. Sharing a file you have already exported does not use another export.</p>
+</div></section>
+
+<section class="band" id="faq"><div class="in two faqg">
+<div><h2>Questions and answers</h2><p class="lead">Didn’t find your answer? Write to <a href="mailto:gearforge.app@gmail.com">gearforge.app@gmail.com</a></p></div>
+<div><details><summary>Do I need to know CAD?</summary><p>No. You enter numbers such as teeth and shaft size, and the app builds the model. The fields have short explanations.</p></details><details><summary>Will the gear fit my old one?</summary><p>If it is an ordinary spur gear and you measure carefully, you have good chances. Printers differ, so print one gear and try it before you make more.</p></details><details><summary>How strong are printed gears?</summary><p>It depends on material, size and print settings. The app gives advice but no guarantee. Do not use printed gears where a failure could hurt someone.</p></details><details><summary>Can I use inches?</summary><p>Yes. You can switch between millimetres and inches.</p></details><details><summary>Are my designs uploaded?</summary><p>No. Designs, measurements and files stay on your phone. There is no account and the camera is not used. If you choose to watch an ad, Google AdMob handles it, with a consent prompt where required.</p></details><details><summary>Does it work offline?</summary><p>Yes, for designing and for exports that do not need an ad. Ads and purchases need a connection.</p></details><details><summary>I changed phones. Do I lose Pro?</summary><p>No. Pro belongs to your Google account. Choose Restore purchases on the new phone. Saved designs stay on the old one.</p></details></div>
+</div></section>
+
+<section class="dark band"><div class="in"><h2>Make your first gear today</h2>
+<div class="act"><a class="btn" href="https://play.google.com/store/apps/details?id=com.gearforge.geargenerator&amp;hl=en">Get it on Google Play</a><span class="note" style="margin:0">Free with 3 exports. No account. Android 7 or later.</span></div></div></section>
+</main>
+<footer class="dark"><div class="in"><span>© 2026 GearForge</span>
+<a href="/gearforge/privacy-policy/">Privacy policy</a><a href="mailto:gearforge.app@gmail.com">Support: gearforge.app@gmail.com</a></div></footer>
+<script src="/app.js"></script>
 </body>
 </html>
